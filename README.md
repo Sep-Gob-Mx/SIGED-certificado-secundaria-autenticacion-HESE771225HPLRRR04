@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-HESE771225HPLRRR04
+HESE771225HPLRRR04
